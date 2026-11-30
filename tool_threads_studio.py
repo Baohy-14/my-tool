@@ -1912,7 +1912,7 @@ with gr.Blocks(title="Tool 2: Threads Studio V11.5 - Pin Main Post First", theme
                 gr.Markdown("### 🛡️ Bước 1: Đánh Dấu Bản Quyền Sở Hữu Fanpage / Kênh")
                 with gr.Row():
                     fp_name_in = gr.Textbox(
-                        value="Bún Đá Rau Má",
+                        value="",
                         placeholder="Nhập tên Fanpage / Kênh TikTok của bạn...",
                         label="Tên Fanpage / Chủ sở hữu",
                         scale=3
